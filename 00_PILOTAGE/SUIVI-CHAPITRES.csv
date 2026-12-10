@@ -1,0 +1,17 @@
+﻿identifiant;titre;responsable;etat_redaction;etat_verification;validation_auteur;sources_initiales;version;prochaine_action
+INTRO;Introduction;Abderrahman EL HISSE;BROUILLON_DISPONIBLE;RELECTURE_A_PLANIFIER;NON_RECUE;S001 et cadrage éditorial;V0.1;Relire le texte et retenir la voix de l’auteur
+C01;D’une initiative citoyenne à une association;Abderrahman EL HISSE;PILOTE_DISPONIBLE;CONTROLE_PARTIEL_S001_P3_P4_P8_2026-12-10;NON_RECUE;S001 p.3,4,8;V0.1;Préparer la fiche autonome de vérification puis une version datée à relire - voir audit du 10 décembre 2026
+C02;La mission et les valeurs dans les décisions;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;S001 p.4;;Compléter la fiche de sources avant rédaction
+C03;Les personnes et l’organisation du collectif;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;S001 p.3,29;;Compléter la fiche de sources avant rédaction
+C04;Partager le savoir à distance;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;S001 p.8,9;;Compléter la fiche de sources avant rédaction
+C05;Former et accompagner dans la durée;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;S001 p.6,10,17;;Compléter la fiche de sources avant rédaction
+C06;Jeunes, mentorat et insertion;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;S001 p.3,8,13;;Compléter la fiche de sources avant rédaction
+C07;Les rencontres dans les territoires;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;S001 p.18,19,25;;Compléter la fiche de sources avant rédaction
+C08;Construire et faire vivre les partenariats;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;S001 p.20-24;;Compléter la fiche de sources avant rédaction
+C09;Les congrès et l’évolution des questions débattues;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;S001 p.8,14-16;;Compléter la fiche de sources avant rédaction
+C10;Ce que les actions permettent d’observer;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;S001 p.6-25;;Compléter la fiche de sources avant rédaction
+C11;Écrire et préserver une mémoire collective avec l’Atelier LN-IA;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;Proposition de méthode LN-IA;;Compléter la fiche de sources avant rédaction
+C12;Transmettre les acquis et ouvrir la suite;Abderrahman EL HISSE;PLAN_PROPOSE;A_PLANIFIER;NON_RECUE;Proposition éditoriale;;Compléter la fiche de sources avant rédaction
+RAP-MRK;Rapport association livre et perspectives ? Marrakech;Abderrahman EL HISSE;RAPPORT_ENRICHI_DISPONIBLE;9_PAGES_INSPECTEES_42_LIENS_24_SIGNETS;NON_RECUE;S001 p.3,4,8,18 et cadrage du projet;2026-12-10 V0.2 couverture et liens;Relire la version Couverture-Liens avant d?cision de diffusion
+DOS-EDIT;Dossier ?ditorial r??dition Marrakech;Abderrahman EL HISSE;REEDITION_WORD_PDF_DISPONIBLE;13_PAGES_INSPECTEES_40_SIGNETS;NON_RECUE;Dossier ?ditorial V0.1 et couverture fournie;2026-12-10 V0.2;Relire la r??dition avant d?cision de diffusion
+GIT-LOCAL;Versionnement local du projet;Atelier LN-IA;MISE_EN_PLACE_LOCALE;CONTROLE_INDEX_AVANT_COMMIT;NON_RECUE;Configuration Git et inventaire local;2026-12-10;Consulter 10_OUTILS/VERSIONNEMENT-LOCAL.md puis poursuivre la vérification du chapitre 1

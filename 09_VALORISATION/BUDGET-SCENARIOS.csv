@@ -1,0 +1,4 @@
+﻿nature;scenario;exemplaires_vendus;prix_vente_unitaire_MAD;cout_impression_unitaire_MAD;cout_distribution_unitaire_MAD;recettes_MAD;couts_variables_MAD;depenses_fixes_MAD;solde_apres_fixes_MAD;temps_auteur_heures;valeur_heure_MAD;temps_valorise_MAD;solde_apres_temps_MAD
+HYPOTHESE_FICTIVE;50 exemplaires;50;180;60;20;9000;4000;2800;2200;65;120;7800;-5600
+HYPOTHESE_FICTIVE;120 exemplaires;120;180;60;20;21600;9600;2800;9200;65;120;7800;1400
+HYPOTHESE_FICTIVE;200 exemplaires;200;180;60;20;36000;16000;2800;17200;65;120;7800;9400

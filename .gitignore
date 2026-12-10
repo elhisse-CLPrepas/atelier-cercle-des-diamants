@@ -1,0 +1,25 @@
+07_PRIVE/
+01_SOURCES/
+05_EDITION/*.docx
+05_EDITION/*.pdf
+00_PILOTAGE/*.docx
+00_PILOTAGE/*.pdf
+__pycache__/
+*.pyc
+~$*
+.venv/
+
+# Fichiers locaux sensibles et environnements
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Profils temporaires LibreOffice et rendus de controle
+04_VALIDATION/**/lo/
+04_VALIDATION/**/lo-profile/
+04_VALIDATION/**/lo-render*/
+04_VALIDATION/**/*.png
+04_VALIDATION/**/*.pdf
+04_VALIDATION/**/*.docx

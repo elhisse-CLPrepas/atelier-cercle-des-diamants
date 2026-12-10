@@ -1,0 +1,7 @@
+Couverture int?gr?e : Couverture-Le-Cercle-des-Diamants-Marrakech.png, fournie explicitement par l?utilisateur pour cette int?gration. Image conserv?e sans retouche. Elle comporte les signatures visuelles Cercle des Diamants et LN-IA. Le p?rim?tre de r?utilisation des marques et ?l?ments repr?sent?s n?est pas ?tabli dans les pi?ces consult?es. Int?gration locale pour relecture, sans approbation institutionnelle d?duite.
+
+42 liens repris du registre CSV : 29 r?f?rences WEB et 13 VID. Annexe limit?e ? ce registre, sans pr?tention d?exhaustivit? des archives de l?association. Statuts historiques maintenus et vid?os non r?put?es visionn?es.
+
+Validation auteur NON_RECUE. Original conserv? ; nouvelle version Couverture-Liens.
+
+Contr?le final : 9 pages, toutes inspect?es visuellement. Couverture enti?re sans recadrage, aucune page blanche ni d?bordement constat?. PDF : 42 URL externes distinctes, concordant avec les 42 URL retenues du CSV, aucun lien du registre absent. 24 signets de navigation issus des titres. Contr?le des liens incorpor?s, sans nouvelle v?rification de disponibilit? des sites.

@@ -1,0 +1,6 @@
+R??dition du dossier ?ditorial, 10 d?cembre 2026, V0.2.
+Originaux conserv?s. Page de couverture remplac?e par l?image Marrakech fournie explicitement par l?utilisateur. Description de couverture, dates et version actualis?es. Pas de r??criture des chapitres ni de nouveaux faits historiques.
+Sources : Word, Markdown et PDF du dossier initial, image fournie. Le document Word conserve ses styles, tableaux, sections, liens et structure de titres. Le Markdown r??dit? accompagne les modifications textuelles.
+Statut des passages descriptifs nouveaux : PROPOSITION graphique. Validation auteur NON_RECUE. Les signatures Cercle des Diamants et LN-IA pr?sentes dans l?image ne valent pas accord institutionnel. P?rim?tre de r?utilisation des marques non document? par cette int?gration locale.
+
+Contr?le final : 13 pages inspect?es visuellement, couverture enti?re, pas de page blanche ni de d?bordement constat?. Quatre tableaux conserv?s avec en-t?te r?p?t? pour le tableau r?parti sur deux pages. PDF : 40 signets et 8 liens pr?sents. Aucun acc?s distant retest?.

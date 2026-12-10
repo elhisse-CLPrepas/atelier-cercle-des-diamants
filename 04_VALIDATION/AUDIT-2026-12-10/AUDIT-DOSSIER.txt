@@ -1,0 +1,88 @@
+AUDIT DU DOSSIER AVANT REPRISE DU PROMPT MAÎTRE
+Le Cercle des Diamants — 10 décembre 2026
+Responsable éditorial : Abderrahman EL HISSE
+Statut : PROPOSITION de diagnostic et de séquence de reprise ; constats locaux DOCUMENTE.
+Aucune validation d’auteur ni approbation de l’association n’est déduite de cet audit.
+
+AVIS
+
+Le pack constitue une base de travail cohérente et techniquement intacte au regard de son manifeste. La reprise documentaire est possible. La priorité proposée est de consolider le chapitre pilote et sa fiche de vérification avant de développer les chapitres suivants. Le dossier n’est pas prêt pour une publication : validations, collecte complémentaire, droits de réutilisation et préparation imprimeur restent à traiter.
+
+L’audit demandé ne vaut pas lancement du PROMPT-MAITRE.md. Aucun chapitre n’a été réécrit, aucun message envoyé et aucune publication effectuée.
+
+PÉRIMÈTRE ET LIMITES
+
+Inventaire récursif, contrôle SHA-256 du manifeste, ouverture technique des six PDF présents, examen des consignes, du suivi, des textes du manuscrit, des principaux registres et du script de construction. Contrôle des cibles locales de l’accueil. Lecture directe et examen visuel des pages physiques 3, 4 et 8 de S001 ; rendus conservés dans ce dossier.
+
+Les pages web n’ont pas été reconsultées et les vidéos n’ont pas été visionnées pendant cette séance. Les recherches Gmail/Drive et les inspections intégrales annoncées dans le rapport de livraison précédent n’ont pas été reproduites. Leurs comptes rendus décrivent la séance antérieure, pas des vérifications nouvelles. La mise en page intégrale des exports et les calculs du simulateur n’ont pas été retestés. L’audit ne certifie donc ni tous les faits historiques ni tous les exports.
+
+CONTRÔLES LOCAUX
+
+- Avant création de cet audit : 61 fichiers, 23 059 905 octets.
+- Manifeste : 59 entrées, 59 empreintes conformes, aucun fichier attendu absent.
+- Hors manifeste : le manifeste lui-même et le bulletin PDF placé à la racine. Ce bulletin est strictement identique à l’archive S002. Ce doublon n’est pas une source indépendante.
+- PDF lisibles par le moteur : S001 29 pages ; S002 1 page ; bulletin racine 1 page ; dossier éditorial 13 pages ; manuscrit 12 pages ; couverture 1 page. Cela confirme les nombres de pages, pas leur qualité visuelle intégrale.
+- Registre CSV : 42 identifiants et 42 URL retenues uniques. Les 42 couples identifiant/URL concordent avec la rubrique sources du JSON. Les autres champs n’ont pas fait l’objet d’une comparaison exhaustive.
+- Accueil : 43 références locales href/src contrôlées, aucune cible absente. Deux liens donnent accès aux fichiers privés de contacts et de modèles d’e-mails.
+- Aucun dépôt Git détecté dans le dossier courant. Le manifeste permet un contrôle d’intégrité initial, mais ne fournit pas un historique de modifications.
+- Les accents sont lisibles lors d’une lecture UTF-8 explicite. Les caractères déformés observés dans certaines sorties du terminal ne suffisent pas à conclure à une corruption des fichiers.
+
+ÉTAT ÉDITORIAL
+
+Le suivi comporte une introduction en brouillon, un pilote disponible et onze chapitres au stade PLAN_PROPOSE. Toutes les validations d’auteur restent NON_RECUE ; le registre des validations ne contient que son en-tête. La fiche DECISIONS-AUTEUR.md reste à renseigner.
+
+Le pilote distingue les faits attribués à S001, les questions d’enquête et les exemples proposés. Sur les pages vérifiées directement, les deux jalons de mars 2020 et du 20 janvier 2021 restent distincts ; les axes, les valeurs et les premiers cycles annoncés sont présents dans la brochure [S001, p. 3, 4 et 8]. Statut : DOCUMENTE dans S001, sans corroboration externe nouvelle. Aucune conclusion d’impact n’est établie par ce contrôle.
+
+POINTS À TRAITER, PAR PRIORITÉ
+
+1. Haute — Fiche du pilote à séparer.
+Preuves : CH01_PILOTE.md conserve un « Dossier éditorial associé au chapitre » ; le suivi demande de relire le pilote et sa fiche, mais aucune fiche autonome dédiée n’est présente dans l’inventaire.
+Effet : le texte destiné au lecteur et les questions de collecte restent mêlés. Le critère de livraison d’un chapitre prêt à relire fixé par AGENTS.md n’est pas entièrement rempli.
+Action proposée : établir une fiche datée, affirmation par affirmation, avec source, page, statut, contradiction et pièce manquante ; préparer ensuite une nouvelle version du texte sans écraser la V0.1.
+
+2. Haute — Preuves complémentaires encore nécessaires.
+Preuves : le manuscrit repose principalement sur S001 ; SYNTHESE-ET-PRIORITES.md demande les archives 2020–2021, entretiens, programmes, bilans et données de participation. Les 13 replays sont enregistrés comme liens extraits et vidéos non consultées.
+Effet : les sources permettent de rapporter ce que l’association annonce, mais ne suffisent pas à écrire des témoignages ou à démontrer ses résultats.
+Action proposée : consolider d’abord les origines et les premiers cycles. Ne pas attribuer CORROBORE sur la seule répétition d’une même information institutionnelle.
+
+3. Haute avant publication — Validations et droits non clôturés.
+Preuves : validations NON_RECUE, registre vide, décisions à renseigner. Aucun registre autonome dédié aux droits des visuels et témoignages n’apparaît dans l’inventaire.
+Effet : la présence d’une photographie dans S001 ne permet pas de conclure à sa réutilisation autorisée dans le livre.
+Action proposée : consigner pour chaque élément envisagé provenance, droits connus, justificatif et décision éditoriale. La couverture est décrite comme une création originale assistée par IA, sans logo institutionnel ; cette déclaration ne règle pas les autres illustrations.
+
+4. Haute avant diffusion — Accueil réservé au dossier de travail.
+Preuves : liens directs vers 07_PRIVE dans OUVRIR-LE-PROJET.html ; originaux documentaires contenant des informations nominatives.
+Effet : diffuser le pack entier ou son accueil pourrait rendre accessibles des éléments privés. Aucune fuite ou publication n’a été constatée par cet audit local.
+Action proposée : préparer, lorsque la diffusion sera demandée, un dossier distinct contenant seulement les fichiers expressément retenus.
+
+5. Moyenne — Export Word à adapter avant changement de version.
+Preuves : construire_livre.py fixe « V0.1 », « 9 décembre 2026 », le sommaire et la description d’une introduction et d’un seul chapitre. Le motif CH[0-9][0-9]_TEXTE.md peut aussi inclure CH01_TEXTE.md en plus du pilote.
+Effet : un futur export peut porter une date, un sommaire ou un état périmés ; un second chapitre 1 pourrait être ajouté. Ce sont des risques déduits de la lecture du code, pas des anomalies observées dans un nouvel export.
+Action proposée : rendre les métadonnées et la sélection des chapitres explicites avant la prochaine génération ; vérifier ensuite le Word et son PDF. Le script n’a pas été exécuté pendant cet audit.
+
+6. Moyenne — Place de LN-IA à arbitrer.
+Preuves : deux paragraphes de l’introduction expliquent le fonctionnement et la valeur du dispositif ; C11 porte sur la mémoire collective avec l’Atelier LN-IA. AGENTS.md demande de garder les procédures techniques dans l’atelier ou une courte annexe méthodologique retenue par l’auteur.
+Effet : risque de détourner le livre de son sujet. Il s’agit d’un choix éditorial, pas d’une erreur historique.
+Action proposée : proposer le déplacement des développements de méthode vers l’atelier ou une annexe, pour décision de l’auteur.
+
+7. Moyenne avant impression — Couverture de prévisualisation.
+Preuve : CHOIX-COUVERTURE.md indique 1024 × 1536 pixels et environ 163 pixels par pouce à 16 × 24 cm ; tranche, quatrième, fond perdu et profil restent à définir.
+Action proposée : conserver cette face avant comme proposition et préparer le fichier final selon le gabarit de l’imprimeur.
+
+8. Faible — Suivi des versions et vocabulaire de décision.
+Preuves : absence de dépôt Git ; inventaire et manifeste décrivent la livraison initiale ; titre « La couverture retenue » alors que les décisions d’auteur restent ouvertes.
+Action proposée : conserver le manifeste initial intact, distinguer les contrôles ultérieurs et employer « proposition » tant que l’acceptation n’est pas enregistrée. Ne pas supprimer le bulletin doublon sans choix de classement.
+
+REPRISE CONCRÈTE PROPOSÉE
+
+Prochaine mission unique : préparer la fiche autonome de vérification du chapitre 1 à partir de S001, puis une version datée prête à relire avec les questions dans cette fiche séparée. Ne pas engager les onze autres chapitres avant cette consolidation. Le prompt maître convient à cette reprise, à condition de lui donner explicitement ce jalon pour éviter qu’il choisisse une autre tâche.
+
+La réception d’un entretien ou d’archives renforcera ensuite le récit. Elle n’est pas nécessaire pour préparer dès maintenant la fiche de vérification avec les limites du corpus présent.
+
+PIÈCES CONSULTÉES
+
+AGENTS.md ; LISEZ-MOI.md ; PROMPT-MAITRE.md ; MANIFEST-SHA256.txt ; INVENTAIRE-FICHIERS.csv ; OUVRIR-LE-PROJET.html ; 00_PILOTAGE/SUIVI-CHAPITRES.csv, JOURNAL-SESSION.md, DECISIONS-AUTEUR.md et CADRAGE-ET-SOMMAIRE.md ; 01_SOURCES/INVENTAIRE-SOURCES.csv et S002_Provenance.md ; S001, pages physiques 3, 4 et 8 ; 02_RECHERCHE/Rapport-source-S001.md, SYNTHESE-ET-PRIORITES.md, Perimetre-de-collecte.md et registres CSV/JSON ; 03_MANUSCRIT/INTRODUCTION.md et CH01_PILOTE.md ; 04_VALIDATION/RAPPORT-LIVRAISON.md et REGISTRE-VALIDATIONS.csv ; 05_EDITION/CHOIX-COUVERTURE.md ; 08_ATELIER_AGENTS/04-MISSION-VERIFICATEUR.md ; 10_OUTILS/construire_livre.py et LIRE-LES-OUTILS.md.
+
+LIVRAISON DE CETTE SÉANCE
+
+Rapport d’audit et trois rendus des pages sources dans 04_VALIDATION/AUDIT-2026-12-10 ; suivi et journal actualisés. Aucun nouveau passage du manuscrit. Aucune nouvelle source externe. Durée de travail de l’auteur non mesurée ; aucun achat ni coût supplémentaire engagé par cette mission.
