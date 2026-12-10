@@ -85,3 +85,9 @@ Demande : créer un README.md cohérent avec le sujet du livre. Livrable : READM
 Sources consultées : LISEZ-MOI.md, 00_PILOTAGE/CADRAGE-ET-SOMMAIRE.md, 00_PILOTAGE/VUE-ENSEMBLE.md, 03_MANUSCRIT/INTRODUCTION.md, 00_PILOTAGE/SUIVI-CHAPITRES.csv et 10_OUTILS/VERSIONNEMENT-LOCAL.md. Fichiers modifiés : README.md, ce journal et SUIVI-CHAPITRES.csv. Contrôle : cohérence avec le cadrage et vérification des liens locaux du README. Aucune diffusion externe.
 
 Prochaine action utile : relecture de la présentation par l'auteur puis préparation de la fiche autonome de vérification du chapitre 1.
+
+## 10 décembre 2026 — Configuration du dépôt GitHub
+
+Instruction explicite de l'auteur : configurer le dépôt distant et pousser le projet vers https://github.com/elhisse-CLPrepas/atelier-cercle-des-diamants.git. Dépôt cible consulté avec git ls-remote : vide avant le premier envoi. Commit du README et de son suivi créé ; remote origin configuré en HTTPS. Préparation du push de main avec suivi origin/main. Sources originales et dossier privé absents des fichiers suivis. Aucun push forcé prévu.
+
+Fichiers modifiés : guide de versionnement, journal et suivi. Sources consultées : état Git local, règles d'exclusion et références distantes GitHub. Statut : DOCUMENTE pour les contrôles et la configuration réalisés. Aucune validation éditoriale nouvelle. Prochaine action : vérifier le résultat du push et la concordance de main avec origin/main.

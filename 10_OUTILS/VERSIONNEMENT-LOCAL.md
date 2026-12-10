@@ -16,7 +16,7 @@ git commit -m "Décrire la modification"
 git log --oneline -5
 ```
 
-Avant chaque commit, contrôler les fichiers ajoutés et les différences. Aucun dépôt distant ni envoi n'est configuré par cette mise en place.
+Avant chaque commit, contrôler les fichiers ajoutés et les différences. Le dépôt distant `origin` est configuré vers https://github.com/elhisse-CLPrepas/atelier-cercle-des-diamants.git à la demande de l’auteur. Pour envoyer les prochains commits après contrôle, utiliser `git push origin main`.
 
 Le manifeste SHA256 et l'inventaire existants restent des instantanés historiques ; ils ne sont pas régénérés à chaque commit. L'historique Git décrit les changements ultérieurs des fichiers suivis.
 
