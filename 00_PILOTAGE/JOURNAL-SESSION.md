@@ -77,3 +77,11 @@ Demande de l'auteur : initialiser Git et préparer un commit propre. Contrôles 
 Fichiers modifiés : .gitignore, ce journal, SUIVI-CHAPITRES.csv ; ajout de 10_OUTILS/VERSIONNEMENT-LOCAL.md. Sources consultées : configuration Git, inventaire local et règles du projet ; aucune nouvelle source documentaire. Statut des ajouts : DOCUMENTE pour le périmètre technique ; PROPOSITION pour la prochaine action éditoriale. Aucune validation d'auteur reçue. Aucun envoi externe.
 
 Prochaine action proposée : préparer la fiche autonome de vérification du chapitre 1 et sa version datée à relire. Le manifeste initial est conservé comme instantané antérieur.
+
+## 10 décembre 2026 — Présentation éditoriale du dépôt
+
+Demande : créer un README.md cohérent avec le sujet du livre. Livrable : README.md à la racine, présentant l'intention éditoriale, les lecteurs, les quatre parties proposées, l'état du manuscrit, les exigences documentaires et les points d'entrée du dossier. Statut du texte : PROPOSITION ; validation d'auteur NON_RECUE. Aucun fait historique nouveau sur l'association ajouté.
+
+Sources consultées : LISEZ-MOI.md, 00_PILOTAGE/CADRAGE-ET-SOMMAIRE.md, 00_PILOTAGE/VUE-ENSEMBLE.md, 03_MANUSCRIT/INTRODUCTION.md, 00_PILOTAGE/SUIVI-CHAPITRES.csv et 10_OUTILS/VERSIONNEMENT-LOCAL.md. Fichiers modifiés : README.md, ce journal et SUIVI-CHAPITRES.csv. Contrôle : cohérence avec le cadrage et vérification des liens locaux du README. Aucune diffusion externe.
+
+Prochaine action utile : relecture de la présentation par l'auteur puis préparation de la fiche autonome de vérification du chapitre 1.
