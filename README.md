@@ -3,7 +3,7 @@
 ## Histoire, transmission et engagement humain
 
 **Projet de livre d’Abderrahman EL HISSE — Production : Atelier LN-IA**  
-Version de travail 0.1 · Présentation du dépôt au 10 décembre 2026
+Version de travail 0.1 · Livre et lecteur numérique · 10 décembre 2026
 
 Comment raconter une histoire associative à partir de ses archives, de ses actions et de la parole des personnes qui y contribuent ? **Le Cercle des Diamants** est un projet de livre documentaire consacré à l’association Cercle Des Diamants. Il propose de préserver une mémoire collective, de décrire les pratiques de transmission et de comprendre les choix qui soutiennent l’engagement humain.
 
@@ -28,6 +28,64 @@ Le manuscrit est commencé : une [introduction](03_MANUSCRIT/INTRODUCTION.md) et
 
 **Le projet ne constitue pas, à ce stade, un livre officiel de l’association.** Aucun partenariat éditorial ou financier n’est établi par ce dossier. Abderrahman EL HISSE assure la responsabilité éditoriale et décide des interprétations, de la version à publier et de son périmètre de diffusion. Les validations restent suivies dans les registres dédiés.
 
+## Lire le livre numérique
+
+Le dossier [`mini-site/`](mini-site/) contient une application **Vite et TypeScript** qui propose une lecture page à page de l’introduction et du chapitre pilote. Sa présentation associe le bleu profond, des accents dorés et une page claire, en continuité avec la couverture du livre. Le texte et sa lisibilité guident la composition.
+
+La couverture ouvre le parcours. Le lecteur peut ensuite parcourir les textes disponibles, consulter leur dossier éditorial et rejoindre une page qui explique la suite du travail. Les chapitres non rédigés restent annoncés comme tels.
+
+### Une navigation mesurée
+
+| Commande | Comportement |
+| --- | --- |
+| **Précédente / Suivante** | Reculer ou avancer d’une page ; les bornes du livre désactivent la commande correspondante |
+| **Balayage tactile horizontal** | Tourner une page avec un geste net ; le défilement vertical reste disponible pour les pages longues |
+| **Touches gauche / droite** | Parcourir une page à la fois, hors champs de saisie et sommaire ouvert |
+| **Début / Fin** | Rejoindre la couverture ou la dernière page |
+| **Sommaire** | Accéder directement aux sections disponibles |
+| **Curseur de progression** | Rejoindre une page précise, avec indication de sa position dans le livre |
+| **A− / A+** | Ajuster la taille du texte dans les limites prévues |
+| **Historique du navigateur** | Retrouver les pages visitées avec les commandes retour et avance |
+
+Les transitions utilisent une translation et une légère rotation de la page. La préférence système de réduction des animations est respectée. La dernière page lue et la taille du texte sont mémorisées uniquement dans le navigateur, lorsque son stockage local est disponible. Les adresses avec fragment permettent de partager une page du lecteur une fois hébergé.
+
+### Lancer la version locale
+
+**Sous Windows : double-cliquer sur [`VISUALISER-LE-LIVRE.cmd`](VISUALISER-LE-LIVRE.cmd), à la racine du projet.** Le lanceur installe les dépendances si elles sont absentes, démarre Vite et ouvre le navigateur lorsque le site est prêt. Garder sa fenêtre ouverte pendant la lecture ; utiliser `Ctrl+C` dans cette fenêtre pour arrêter le serveur. Si le port habituel est occupé, Vite choisit un autre port et ouvre l’adresse correspondante.
+
+Prérequis : Node.js **24 LTS**, avec npm. Depuis la racine du dépôt :
+
+```powershell
+cd mini-site
+npm.cmd ci
+npm.cmd run dev
+```
+
+Ouvrir l’adresse locale indiquée par Vite. Sous macOS ou Linux, utiliser `npm` à la place de `npm.cmd`.
+
+Pour contrôler le projet et préparer les fichiers du site :
+
+```powershell
+npm.cmd test
+npm.cmd run build
+npm.cmd run preview
+```
+
+La compilation produit `mini-site/dist/`, avec des chemins d’assets relatifs. Le site doit être servi par HTTP ; ouvrir directement `index.html` depuis le disque ne remplace pas le serveur local. Aucun hébergement ni déploiement automatique n’est activé dans cette version.
+
+### Une seule version des textes
+
+Le lecteur importe directement [`INTRODUCTION.md`](03_MANUSCRIT/INTRODUCTION.md) et [`CH01_PILOTE.md`](03_MANUSCRIT/CH01_PILOTE.md). Les paragraphes, citations et tableaux sont conservés dans leur ordre. La pagination est propre au lecteur et ne correspond pas à celle des PDF sources ou des exports imprimés. Une correction du manuscrit est reprise au prochain lancement ou à la prochaine compilation.
+
+| Fichier | Rôle |
+| --- | --- |
+| [`mini-site/src/book.ts`](mini-site/src/book.ts) | Découpage du manuscrit et rendu des paragraphes et tableaux |
+| [`mini-site/src/main.ts`](mini-site/src/main.ts) | Parcours de lecture, navigation, sommaire et préférences |
+| [`mini-site/src/style.css`](mini-site/src/style.css) | Présentation du livre, adaptation aux écrans et animations |
+| [`mini-site/tests/book.test.ts`](mini-site/tests/book.test.ts) | Contrôles de conservation des textes, bornes de navigation et échappement HTML |
+
+Les sources originales et le dossier privé ne sont pas embarqués dans le site. Le statut de version de travail reste visible : cette maquette permet la lecture et la préparation éditoriale, sans constituer une édition validée. Le [guide du mini-site](mini-site/README.md) précise son fonctionnement et ses limites.
+
 ## Une écriture fondée sur les sources
 
 Les affirmations précises doivent renvoyer à une pièce consultée. La source initiale est la présentation institutionnelle S001, conservée localement dans `01_SOURCES/`. Les références de page correspondent aux pages physiques du PDF, de 1 à 29. Le [registre documentaire](02_RECHERCHE/Registre-sources-web.md) permet de retrouver les références web et leur état de consultation.
@@ -51,6 +109,7 @@ Aucune citation, aucun témoignage ni chiffre d’impact ne doit être inventé.
 | `08_ATELIER_AGENTS/` | Missions et guides de travail de l’atelier |
 | `09_VALORISATION/` | Hypothèses économiques et suivi du temps de production |
 | `10_OUTILS/` | Scripts et documentation technique |
+| `mini-site/` | Lecteur numérique Vite, styles et tests |
 
 Pour commencer, lire le [cadrage éditorial](00_PILOTAGE/CADRAGE-ET-SOMMAIRE.md), puis l’introduction et le chapitre pilote. Le [suivi des chapitres](00_PILOTAGE/SUIVI-CHAPITRES.csv) indique les travaux à poursuivre ; le [journal des sessions](00_PILOTAGE/JOURNAL-SESSION.md) conserve la trace des interventions. L’[accueil local](OUVRIR-LE-PROJET.html) et le [guide de prise en main](LISEZ-MOI.md) complètent cette navigation.
 

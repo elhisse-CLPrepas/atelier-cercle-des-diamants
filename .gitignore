@@ -23,3 +23,10 @@ __pycache__/
 04_VALIDATION/**/*.png
 04_VALIDATION/**/*.pdf
 04_VALIDATION/**/*.docx
+
+# Application Vite : dependances et compilation locales
+node_modules/
+mini-site/dist/
+
+# Copies de livraison regenerees : conserver les manifestes et rapports a cote
+04_VALIDATION/**/livraison/
