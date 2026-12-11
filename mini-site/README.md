@@ -23,7 +23,15 @@ npm.cmd run build
 npm.cmd run preview
 ```
 
-`build` vérifie TypeScript puis compile le site dans `dist/`. `preview` sert cette compilation localement. Ce serveur de prévisualisation n’est pas un hébergement de production. Les chemins relatifs des ressources permettent une installation dans un sous-dossier d’un hébergement statique. Aucun workflow de publication n’est configuré.
+`build` vérifie TypeScript puis compile le site dans `dist/`. `preview` sert cette compilation localement. Ce serveur de prévisualisation n’est pas un hébergement de production. Les chemins relatifs des ressources permettent une installation dans un sous-dossier d’un hébergement statique.
+
+## Publication GitHub Pages
+
+Le workflow `.github/workflows/pages.yml`, à la racine du dépôt, publie uniquement `mini-site/dist/` après `npm ci`, `npm test` et `npm run build`. Il est déclenché par un push sur `main` ou depuis GitHub Actions. Le dépôt entier est lu pour compiler les imports du manuscrit et de la couverture ; seul le site compilé est envoyé dans l’artefact de publication.
+
+GitHub Pages utilise la source **GitHub Actions**. L’adresse prévue est https://elhisse-clprepas.github.io/atelier-cercle-des-diamants/.
+
+Le script `scripts/ecrire-deploiement.mjs` est exécuté après la compilation dans le workflow. Il crée `dist/deploiement.json` avec l’identifiant du commit et du run. Il peut aussi être exécuté localement après `build` pour identifier une compilation de contrôle. La publication ne modifie pas le statut éditorial de la maquette.
 
 Les versions effectivement installées sont conservées dans `package-lock.json`. Utiliser `npm ci` pour les réinstaller à l’identique.
 

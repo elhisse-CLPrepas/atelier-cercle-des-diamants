@@ -30,4 +30,10 @@ Plusieurs scripts utilisent les chemins des dossiers d’ateliers indiqués par 
 
 Le versionnement local de cette séance n’envoie aucun commit sur `origin`. Les publications du Module 06 consignées dans le journal concernent son dépôt distinct.
 
+## Publication du lecteur sur GitHub Pages
+
+À la demande explicite de l’auteur, le workflow `.github/workflows/pages.yml` prépare la publication du lecteur sur https://elhisse-clprepas.github.io/atelier-cercle-des-diamants/. Un push sur `main` déclenche les tests et la compilation, puis le déploiement du seul dossier `mini-site/dist/`. Cette configuration remplace le fonctionnement sans déploiement des premières séances.
+
+Avant un prochain push, relire les changements et lancer les contrôles du lecteur. Après publication, comparer le commit du fichier public `deploiement.json` à celui attendu et vérifier l’accueil ainsi que les ressources compilées. Un échec technique ou une publication ne constitue pas une décision de validation éditoriale.
+
 Prochaine action éditoriale proposée : préparer la fiche autonome de vérification du chapitre 1, puis une version datée à relire. Aucune validation d'auteur n'est présumée.

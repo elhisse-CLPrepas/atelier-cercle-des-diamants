@@ -169,3 +169,15 @@ Contrôles de cette session : compilation TypeScript/Vite réussie, cinq tests d
 Sources consultées : instructions AGENTS, état et diff Git, README et guides locaux, sources/tests/configuration du lecteur, manifestes et rapports des interventions précédentes. Statut : DOCUMENTE pour le versionnement et les contrôles ; aucun nouveau fait historique ni validation éditoriale. Le manuscrit reste inchangé ; les nouveaux supports gardent leur statut PROPOSITION, validation d'auteur NON_RECUE.
 
 Aucun push, déploiement ou message envoyé. Prochaine action utile : poursuivre la relecture du chapitre 1 ou examiner les deux commits locaux avant un éventuel envoi distant explicitement demandé.
+
+## 11 décembre 2026 — Préparation du push et du déploiement du lecteur du livre
+
+Instruction explicite de l'auteur : pousser et déployer vers GitHub après vérification de l'existence du dépôt distant. Dépôt confirmé par Git et GitHub : elhisse-CLPrepas/atelier-cercle-des-diamants, public, branche main. Référence distante initiale : 3968f29, ancêtre des deux commits locaux e01d904 et 5d23694. L'API Pages indiquait l'absence de site avant configuration.
+
+GitHub Pages activé par l'API en mode workflow. Adresse retournée : https://elhisse-clprepas.github.io/atelier-cercle-des-diamants/. Ajout du workflow .github/workflows/pages.yml, du script de marqueur de déploiement et du vérificateur HTTP. Actions épinglées aux révisions de la documentation officielle Vite consultée le 11 décembre. Tests et compilation avant déploiement ; artefact limité à mini-site/dist. Sources originales et privé non publiés par le site. Les documents suivis restent consultables dans le dépôt public selon le périmètre de Git.
+
+Fichiers modifiés : README, guide du mini-site, guide de versionnement, journal et suivi ; ajout du workflow, de mini-site/scripts/ecrire-deploiement.mjs, de 10_OUTILS/verifier-publication-livre.py et de la fiche 04_VALIDATION/DEPLOIEMENT-LIVRE-2026-12-11/PREPARATION.md. Sources techniques : documentation officielle Vite et API GitHub Pages, liens dans la fiche. Aucun fait historique ajouté.
+
+Contrôles avant push : cinq tests du lecteur réussis, compilation TypeScript/Vite réussie, génération du marqueur local réussie, imports des manuscrits et couverture présents dans Git, diff relu. Statut : DOCUMENTE pour la configuration ; textes du lecteur toujours PROPOSITION, validation d'auteur NON_RECUE. La publication technique ne vaut pas validation éditoriale.
+
+Suite de cette mission autorisée : commit de configuration, push main, suivi du run de déploiement, contrôle du marqueur correspondant au commit et des ressources publiques. Le workflow et le marqueur conservent l'identité du déploiement. Le compte rendu final rapporte le résultat réel ; le reçu HTTP est conservé localement dans mini-site/dist/verification-publication.json, hors Git, pour éviter un second déploiement documentaire. Aucun envoi WhatsApp.

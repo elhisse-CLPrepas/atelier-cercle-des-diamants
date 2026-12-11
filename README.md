@@ -71,7 +71,15 @@ npm.cmd run build
 npm.cmd run preview
 ```
 
-La compilation produit `mini-site/dist/`, avec des chemins d’assets relatifs. Le site doit être servi par HTTP ; ouvrir directement `index.html` depuis le disque ne remplace pas le serveur local. Aucun hébergement ni déploiement automatique n’est activé dans cette version.
+La compilation produit `mini-site/dist/`, avec des chemins d’assets relatifs. Le site doit être servi par HTTP ; ouvrir directement `index.html` depuis le disque ne remplace pas le serveur local.
+
+### Publication sur GitHub Pages
+
+Le lecteur est destiné à l’adresse **[Lire Le Cercle des Diamants](https://elhisse-clprepas.github.io/atelier-cercle-des-diamants/)**. Le [dépôt de travail](https://github.com/elhisse-CLPrepas/atelier-cercle-des-diamants) conserve les sources suivies par Git.
+
+Le [workflow Pages](.github/workflows/pages.yml) installe les dépendances verrouillées, exécute les tests et compile le lecteur à chaque push sur `main`. Il publie uniquement `mini-site/dist/`. Les textes de travail inclus dans le lecteur gardent leur statut de proposition ; la publication technique ne vaut pas validation éditoriale.
+
+Le fichier `deploiement.json` à la racine du site indique le commit effectivement déployé. Les sources originales, le dossier privé et les rapports de production ne font pas partie de l’artefact Pages.
 
 ### Une seule version des textes
 
