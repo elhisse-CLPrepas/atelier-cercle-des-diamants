@@ -1,0 +1,63 @@
+{
+  "date_reference": "2026-12-11",
+  "resultat": "RÉUSSI",
+  "ressources": [
+    {
+      "ressource": "reste-a-faire-s22-s23.html",
+      "http": 200,
+      "octets": 11965
+    },
+    {
+      "ressource": "seance-22.html",
+      "http": 200,
+      "octets": 20718
+    },
+    {
+      "ressource": "seance-23.html",
+      "http": 200,
+      "octets": 18024
+    },
+    {
+      "ressource": "03-MESSAGES-WhatsApp/index.html",
+      "http": 200,
+      "octets": 12738
+    },
+    {
+      "ressource": "03-MESSAGES-WhatsApp/complements-s22-s23.js",
+      "http": 200,
+      "octets": 4041
+    },
+    {
+      "ressource": "assets/js/reste-a-faire-s22-s23.js",
+      "http": 200,
+      "octets": 5262
+    },
+    {
+      "ressource": "assets/css/reste-a-faire-s22-s23.css",
+      "http": 200,
+      "octets": 4030
+    },
+    {
+      "ressource": "02-GUIDES/lecture-workflows-s23/lecture-numerique.html",
+      "http": 200,
+      "octets": 87432
+    },
+    {
+      "ressource": "01-SEANCES/complements-s22-s23-2026-12-11/index.html",
+      "http": 200,
+      "octets": 3669
+    },
+    {
+      "ressource": "01-SEANCES/complements-s22-s23-2026-12-11/kit-reprise-s22-s23.zip",
+      "http": 200,
+      "octets": 5591
+    },
+    {
+      "ressource": "01-SEANCES/complements-s22-s23-2026-12-11/03-FICHE-CANDIDAT.html",
+      "http": 200,
+      "octets": 4426
+    }
+  ],
+  "rendu_visuel": "NON TESTÉ",
+  "serveur_temporaire": "ARRÊTÉ"
+}

@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-11",
+  "originals": {
+    "contenus/seance-22.md": "948b467a1cee216882214b632005a45fc9de5469192e043bd937fb9580d6c755",
+    "seance-22.html": "89834dbf043e5f8469586c69d7af70478e9ea81f32c3b0f7fad38d395bf9c713",
+    "contenus/seance-23.md": "93a7978645a536d8b088fbd8bbf01647e814cfc3fa88e2155e426155e4886e39",
+    "seance-23.html": "865c930c6dc83342e226a489beabc07dc7a049aad38adf6b37315727c350f545",
+    "index.html": "5394364116644fe900a4b082652b476e9db5eb764f8fa4ac9105f8862767b0fa",
+    "parcours-module06.html": "2b38c2fb3ac6e0e25874e67f510c5402937569449285d71a9f7f5ea2386e7df0",
+    "assets/data/module06-sessions.json": "fd3038fce115f94dc30a5393a6d6094516f98057079f9cec2b16db186938d855",
+    "03-MESSAGES-WhatsApp/index.html": "4614ca2c00f4487b0a215709c7fc189bf2fa4967530ab5cc35ec3dd8e047cd25",
+    "03-MESSAGES-WhatsApp/README.md": "0ce1f59a5081ea9b5cd427a3c06cf95f7573e3f0547e16e30cb02ce8bb832594",
+    "README.md": "d95458cccc5c29dbb55528971597c1eec212d439e0106f4e9d6c5d85d7b6c8a9",
+    "SYNCHRONISATION.md": "c3085797d1b54458b73885170a971da18eca5eb9010099d1995ca56905bbba05",
+    ".gitignore": "8f07e659d2053d3fdda6cf3ba0bd09de8f791be66bb7d3d4d91fc45ba44f9b35"
+  },
+  "outputs": {
+    "01-SEANCES/complements-s22-s23-2026-12-11/00-RESTE-A-FAIRE.md": "d3b9c3707cdd7c1c743fa4a59503345eab00a001b90a5e71566ac8690d2286e5",
+    "01-SEANCES/complements-s22-s23-2026-12-11/01-REPRISE-S22.md": "1e6d2dd7289a7f8d390f54f69838bf3bcdf578ccad60dc0b32ba6d94ad6d896f",
+    "01-SEANCES/complements-s22-s23-2026-12-11/02-CONDUCTEUR-S23.md": "4b4260ef11ba5240051b9f63f9dcc67d45a67416d17d1bc7f64409926c5bd8ad",
+    "01-SEANCES/complements-s22-s23-2026-12-11/03-FICHE-CANDIDAT.md": "ae529e72a1207aecc01625270726e3df2e36bc8da312f0d7008f542249c43c0e",
+    "01-SEANCES/complements-s22-s23-2026-12-11/04-WORKFLOW-ET-GITHUB.md": "c086e97e07b3b9a3477eebeec4855e5c7846939d688e486fa0ba603eaf38b38c",
+    "01-SEANCES/complements-s22-s23-2026-12-11/05-GRILLE-CLOTURE.md": "15e2230c952b298994ceabd35651a56f1c6811d90d477f4fea60e3152184ba52",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S21/S21-Fiche-candidat.md": "35564b8df6cd70d8633764d3cb9b5e6ec8ab8cc98b31fbe64bf939e711ecae2e",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S21/S21-Relais-S22.md": "366afe62bfca73c59de3a5b5ccea75b82907f30de8619a3093bc97fb5243f26d",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S21/S21-Exercices.md": "474fa2163bffadb8ad01d53c2da8c648cf02cc3918270cbfa4943e4afc63d817",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S21/S21-Checklist-et-grille.md": "173a96112c7306a6aedc751e3310e9631bd8d1f760338285985eac20ba17793b",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S22/Fiche-candidat-S22.md": "258aeb55fbb5bc85aa5aa94f46f988436340172e1b54eeb3152099bc06937660",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S22/Conducteur-S22.md": "ac8e8c164263e9478aab8346d6243eb7d4d2937a4d5457c132f5a4acec39dd28",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S22/Prompts-S22.md": "ab4185090563b446f4a17c7e1ba871e5df6ab31c634613a7d1f747fb9e8760ea",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S22/Checklist-grille-S22.md": "be09b78e15bb9e1ea1d19fbe41aa6adeec8dea8c7b07248fb165fdaf3df4bb4c",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/S23-Fiche-candidat.md": "40e2b32686280038007e8c09bbd3b734d431ea5c4eacb5dc4361b49a95244593",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/S23-Conducteur-formateur.md": "1eb1dc5d44d3753408382b58f97741c3180a33ed04d473f174c0e2d707fc3811",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/S23-Prompts.md": "b2ae1a66fbfc02c039afb611035247257579b3bbadd2a677ff606d526336411f",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/S23-Checklist.md": "2e404a087dfe0dfa35525cb6d87507fd1cef70aea0b5dcdefc1ad7b588532e2b",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/Algorithme-Workflow-S23.md": "e52b396fb1725e4dfc60380f15760dad6e1351bb264f08f5a6dce770cf83e7a2",
+    "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/journal-workflow-S23.md": "7bf42c89280100e6851cd311db64c0a14504077e0bbf088d327bcc59ec4dc09c",
+    "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/dossier-atelier-vscode-codex.md": "ad6879bd835d075a5c678663f6760784de19c034e9573ed89f9fc5fb13f23de5",
+    "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/journal-decisions.md": "333f90bbe5b571e57ad1af3a994d744e902f7829e1ab3b22070a09b87ad67490",
+    "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/prompt-et-reponse-S22.md": "344aa4efcc22aea85823f2d48e41b5f5f9abf66eee788a67ce062df5aaa68c4c",
+    "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/rapport-apres-action-S22.md": "5fec7eeb19f4d4e3204034c3874c5f56a16a92a0304443c78161d3507677ec54",
+    "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/07-portfolio/preuve-22-atelier-numerique.md": "003fb5cb57c4d1d41b9c6648bf41eab862858c3a45109afde0928c6531c99260",
+    "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/initiation-git-github.md": "9b4ed5ba8586304d4bb9ac1ad8a5711d644b6a12dc0fe01b2ea891ac81fc439a",
+    "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/07-portfolio/preuve-23-git-github.md": "dad6195e64143a153a074820ef460dbac6b4c5a2c4b1253bb2fde97931bf9804",
+    "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/plan-workflow-S24.md": "f68f49a1f03436ec0f7d14cb4cfff491d508e4d3f7719e36a893f9296324a996",
+    "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/README.md": "4617f663fefa263ff0aca97f8ec8d8b03203774dc33c026e30352f89a733890b",
+    "01-SEANCES/complements-s22-s23-2026-12-11/kit-reprise-s22-s23.zip": "f945c46c1fe59694971875dd1702398a29860d02dced9652db6fea43e4a81a17",
+    "02-GUIDES/lecture-workflows-s23/lecture.js": "c307fb5ce283b93d64df5d3774e29bf64ee2666327153672513cf49145099c03",
+    "02-GUIDES/lecture-workflows-s23/lecture.css": "43d6274b561a58bac0cb7f343e41a9b346fc722c00c3d2da887a42c6871c9b95",
+    "02-GUIDES/lecture-workflows-s23/GUIDE-WORKFLOWS-PRATIQUE-MODULE-06-SEANCE-23-V1-A-VALIDER.md": "93bf66800cce76bb9814634e11cc57c1db55d7e0800c5c71743ab104faa2d7e9",
+    "02-GUIDES/lecture-workflows-s23/lecture-numerique.html": "1b94c64b5a39e0333a2c33241150a51c1bc7706340c9e85657708fbd2a043538",
+    "01-SEANCES/complements-s22-s23-2026-12-11/suivi-reste-a-faire.csv": "c791654edf019121a55bcd20057731fe83b7869e6a49218beff8e256f7a08c53",
+    "assets/js/reste-a-faire-s22-s23.js": "b097d374454cd95f508fd1ccd5a600eda5b141b1d4af53e819f7464753f289ed",
+    "assets/css/reste-a-faire-s22-s23.css": "53b326672c96c376e28409e47b3432de55674dbb38a7b55a527a4c7a632fe4cd",
+    "contenus/seance-22.md": "85d83a271bd576d2db45434c116379dc2165b021d8fea93525e1ddfa1ecba883",
+    "seance-22.html": "125ad16ac9099495578f5024898c6c3947310e4b6d6d1a902a2fd1ca6ddcf182",
+    "contenus/seance-23.md": "f65b1d0942102393e6b69c4b13618046260d5a21bafb123e4a7d9987b92dd6b2",
+    "seance-23.html": "9720cf205f7a8d6508a213710a84d846b76e07a1d51b88fdc957bd12b5043a59",
+    "index.html": "2b205fb1284e78bdd82c931577376a6c1773175b51b7bd73f480ed2554fc2ad9",
+    "parcours-module06.html": "986aa32b04b828f9d002acb77d30b1ea70b8d27f71e06b3c2d09b1b2bbe15eb3",
+    "assets/data/module06-sessions.json": "33efac45e8435d487834182c354cd1c3b5a4033072387f1919c87492223c2c77",
+    "03-MESSAGES-WhatsApp/message-reprise-S22-2026-12-11.md": "77343844010d677a2f2b35c4b393eef47c15a2084bd82b46c92d539726e0cc4e",
+    "03-MESSAGES-WhatsApp/message-reprise-S23-2026-12-11.md": "b26da5d53bbaf0ef900e9a01de7f93fb7bb185c7ae029ad85b31369395e5b685",
+    "03-MESSAGES-WhatsApp/complements-s22-s23.js": "c767412ed7786819d11a0dd7dae93f6df6f6563d85651622d9b1bd1029c7d2af",
+    "03-MESSAGES-WhatsApp/index.html": "165444aebd72ab1e99ff3b8b27bd8b872ba62b47bec4f82232a9e0a14ca07463",
+    "03-MESSAGES-WhatsApp/README.md": "aefd4839f5ee64dcc5a255ff1a26314ac6551f2cba3ce9f94808e2d2d9393156",
+    "reste-a-faire-s22-s23.html": "d1f3dee46f6a9bab316a8fe52f9b965ed210921cd84b36b81c93644becb6bec3",
+    "01-SEANCES/complements-s22-s23-2026-12-11/SOURCES.md": "9fc66f4aeb3be78ee018aef2ff03f16303b7cd974ab88c1bd6f6a116aa1d6f32",
+    "01-SEANCES/complements-s22-s23-2026-12-11/MANIFESTE-SOURCES.json": "d2598a393efd92d693bdc501100aff48c51c0bde0fd9738156d20c63a44dc727",
+    "01-SEANCES/complements-s22-s23-2026-12-11/SOURCES.html": "1668aa62b34a41fabb18baef06fbd2e48515fe453692dc5bb885a8b228b7fdb7",
+    "01-SEANCES/complements-s22-s23-2026-12-11/00-RESTE-A-FAIRE.html": "50831f8d8342ddf4a86ab2875dbedcd52a2e315149a5f730b44982ee42b3d5a2",
+    "01-SEANCES/complements-s22-s23-2026-12-11/01-REPRISE-S22.html": "4093a28663e0fc834e38f2c9a6cc2f4e1c31a2d69e7e39389c4eeb40ce332bc0",
+    "01-SEANCES/complements-s22-s23-2026-12-11/02-CONDUCTEUR-S23.html": "a58435de8b61fe64d20e8a82b7577b7489fa15b138936107c8717615889b5e6d",
+    "01-SEANCES/complements-s22-s23-2026-12-11/03-FICHE-CANDIDAT.html": "bd63c42b3904be611850e8a89945cf0396d505be8281fd2aa3f0a17b176cc340",
+    "01-SEANCES/complements-s22-s23-2026-12-11/04-WORKFLOW-ET-GITHUB.html": "0f2d5001172c718ea175742243fce2624cf7f851563001a1f24c2306c9a0b44a",
+    "01-SEANCES/complements-s22-s23-2026-12-11/05-GRILLE-CLOTURE.html": "1d3bb40924f3dc99a2890159b497c5816989dd0017d9424cd8c4c9344f901b90",
+    "01-SEANCES/complements-s22-s23-2026-12-11/index.html": "93ae853cdbe17312746b9a3f0f995a07001a1668893025c8e2da1c62c1265652",
+    "README.md": "4bcd04ea0f0643b231ab4c4c5c74a9977167ce9ec1f3f00a26e7bad8a23e3e37",
+    "SYNCHRONISATION.md": "f923fe29517507a4e343060b91d126aa4fe7c142f07b48c5e676922899a3f8b1",
+    ".gitignore": "3aa9b3304e0143e70b28e30b66aed6039430fd6a63508142efa019524c381d36",
+    "outils/preparer-module06-s22-s23.py": "70c9f0a8d438d7da31a7aa965c63cc3a2e771872b583a7a22f2cead3b36d568e",
+    "outils/complements-module06/00-RESTE-A-FAIRE.md": "d3b9c3707cdd7c1c743fa4a59503345eab00a001b90a5e71566ac8690d2286e5",
+    "outils/complements-module06/01-REPRISE-S22.md": "1e6d2dd7289a7f8d390f54f69838bf3bcdf578ccad60dc0b32ba6d94ad6d896f",
+    "outils/complements-module06/02-CONDUCTEUR-S23.md": "4b4260ef11ba5240051b9f63f9dcc67d45a67416d17d1bc7f64409926c5bd8ad",
+    "outils/complements-module06/03-FICHE-CANDIDAT.md": "ae529e72a1207aecc01625270726e3df2e36bc8da312f0d7008f542249c43c0e",
+    "outils/complements-module06/04-WORKFLOW-ET-GITHUB.md": "c086e97e07b3b9a3477eebeec4855e5c7846939d688e486fa0ba603eaf38b38c",
+    "outils/complements-module06/05-GRILLE-CLOTURE.md": "15e2230c952b298994ceabd35651a56f1c6811d90d477f4fea60e3152184ba52",
+    "outils/complements-module06/style.css": "53b326672c96c376e28409e47b3432de55674dbb38a7b55a527a4c7a632fe4cd",
+    "outils/complements-module06/suivi.js": "b097d374454cd95f508fd1ccd5a600eda5b141b1d4af53e819f7464753f289ed",
+    "07-RAPPORTS/rapport-complements-s22-s23-2026-12-11.md": "549869da859e69989019f4cb576ff3dbeb5c90cb3b672df3077d230bdd9845b5"
+  },
+  "sources": [
+    {
+      "source": "atelier-seance-21-ln-ia/public/ressources/S21-Fiche-candidat.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S21/S21-Fiche-candidat.md",
+      "sha256": "35564b8df6cd70d8633764d3cb9b5e6ec8ab8cc98b31fbe64bf939e711ecae2e",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-21-ln-ia/public/ressources/S21-Relais-S22.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S21/S21-Relais-S22.md",
+      "sha256": "366afe62bfca73c59de3a5b5ccea75b82907f30de8619a3093bc97fb5243f26d",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-21-ln-ia/public/ressources/S21-Exercices.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S21/S21-Exercices.md",
+      "sha256": "474fa2163bffadb8ad01d53c2da8c648cf02cc3918270cbfa4943e4afc63d817",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-21-ln-ia/public/ressources/S21-Checklist-et-grille.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S21/S21-Checklist-et-grille.md",
+      "sha256": "173a96112c7306a6aedc751e3310e9631bd8d1f760338285985eac20ba17793b",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-22-ln-ia/03-candidat/Fiche-candidat-S22.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S22/Fiche-candidat-S22.md",
+      "sha256": "258aeb55fbb5bc85aa5aa94f46f988436340172e1b54eeb3152099bc06937660",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-22-ln-ia/02-formateur/Conducteur-S22.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S22/Conducteur-S22.md",
+      "sha256": "ac8e8c164263e9478aab8346d6243eb7d4d2937a4d5457c132f5a4acec39dd28",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-22-ln-ia/04-prompts/Prompts-S22.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S22/Prompts-S22.md",
+      "sha256": "ab4185090563b446f4a17c7e1ba871e5df6ab31c634613a7d1f747fb9e8760ea",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-22-ln-ia/03-candidat/Checklist-grille-S22.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S22/Checklist-grille-S22.md",
+      "sha256": "be09b78e15bb9e1ea1d19fbe41aa6adeec8dea8c7b07248fb165fdaf3df4bb4c",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/S23-Fiche-candidat.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/S23-Fiche-candidat.md",
+      "sha256": "40e2b32686280038007e8c09bbd3b734d431ea5c4eacb5dc4361b49a95244593",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/S23-Conducteur-formateur.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/S23-Conducteur-formateur.md",
+      "sha256": "1eb1dc5d44d3753408382b58f97741c3180a33ed04d473f174c0e2d707fc3811",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/S23-Prompts.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/S23-Prompts.md",
+      "sha256": "b2ae1a66fbfc02c039afb611035247257579b3bbadd2a677ff606d526336411f",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/S23-Checklist.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/S23-Checklist.md",
+      "sha256": "2e404a087dfe0dfa35525cb6d87507fd1cef70aea0b5dcdefc1ad7b588532e2b",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/Algorithme-Workflow-S23.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/Algorithme-Workflow-S23.md",
+      "sha256": "e52b396fb1725e4dfc60380f15760dad6e1351bb264f08f5a6dce770cf83e7a2",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/journal-workflow-S23.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/sources/S23/journal-workflow-S23.md",
+      "sha256": "7bf42c89280100e6851cd311db64c0a14504077e0bbf088d327bcc59ec4dc09c",
+      "usage": "Copie documentaire inchangée ; statut et contexte d’origine conservés."
+    },
+    {
+      "source": "atelier-seance-22-ln-ia/03-candidat/mon-dossier-challenge-module06/06-workflows/dossier-atelier-vscode-codex.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/dossier-atelier-vscode-codex.md",
+      "sha256": "ad6879bd835d075a5c678663f6760784de19c034e9573ed89f9fc5fb13f23de5",
+      "usage": "Modèle S22 vierge, à copier sans écraser les traces déjà commencées."
+    },
+    {
+      "source": "atelier-seance-22-ln-ia/03-candidat/mon-dossier-challenge-module06/06-workflows/journal-decisions.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/journal-decisions.md",
+      "sha256": "333f90bbe5b571e57ad1af3a994d744e902f7829e1ab3b22070a09b87ad67490",
+      "usage": "Modèle S22 vierge, à copier sans écraser les traces déjà commencées."
+    },
+    {
+      "source": "atelier-seance-22-ln-ia/03-candidat/mon-dossier-challenge-module06/06-workflows/prompt-et-reponse-S22.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/prompt-et-reponse-S22.md",
+      "sha256": "344aa4efcc22aea85823f2d48e41b5f5f9abf66eee788a67ce062df5aaa68c4c",
+      "usage": "Modèle S22 vierge, à copier sans écraser les traces déjà commencées."
+    },
+    {
+      "source": "atelier-seance-22-ln-ia/03-candidat/mon-dossier-challenge-module06/06-workflows/rapport-apres-action-S22.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/06-workflows/rapport-apres-action-S22.md",
+      "sha256": "5fec7eeb19f4d4e3204034c3874c5f56a16a92a0304443c78161d3507677ec54",
+      "usage": "Modèle S22 vierge, à copier sans écraser les traces déjà commencées."
+    },
+    {
+      "source": "atelier-seance-22-ln-ia/03-candidat/mon-dossier-challenge-module06/07-portfolio/preuve-22-atelier-numerique.md",
+      "copie": "01-SEANCES/complements-s22-s23-2026-12-11/modeles-candidat/07-portfolio/preuve-22-atelier-numerique.md",
+      "sha256": "003fb5cb57c4d1d41b9c6648bf41eab862858c3a45109afde0928c6531c99260",
+      "usage": "Modèle S22 vierge, à copier sans écraser les traces déjà commencées."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/guides/lecture.js",
+      "copie": "02-GUIDES/lecture-workflows-s23/lecture.js",
+      "sha256": "c307fb5ce283b93d64df5d3774e29bf64ee2666327153672513cf49145099c03",
+      "usage": "Ressource du lecteur S23 reprise sans modification."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/guides/lecture.css",
+      "copie": "02-GUIDES/lecture-workflows-s23/lecture.css",
+      "sha256": "43d6274b561a58bac0cb7f343e41a9b346fc722c00c3d2da887a42c6871c9b95",
+      "usage": "Ressource du lecteur S23 reprise sans modification."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/guides/GUIDE-WORKFLOWS-PRATIQUE-MODULE-06-SEANCE-23-V1-A-VALIDER.md",
+      "copie": "02-GUIDES/lecture-workflows-s23/GUIDE-WORKFLOWS-PRATIQUE-MODULE-06-SEANCE-23-V1-A-VALIDER.md",
+      "sha256": "93bf66800cce76bb9814634e11cc57c1db55d7e0800c5c71743ab104faa2d7e9",
+      "usage": "Ressource du lecteur S23 reprise sans modification."
+    },
+    {
+      "source": "atelier-seance-23-ln-ia/public/ressources/guides/lecture-numerique.html",
+      "copie": "02-GUIDES/lecture-workflows-s23/lecture-numerique.html",
+      "sha256_source": "d009fd678a76ace795b443b0279b35bfb716bbb83fcffe41956a36ddc75bd0d7",
+      "sha256_copie": "1b94c64b5a39e0333a2c33241150a51c1bc7706340c9e85657708fbd2a043538",
+      "usage": "Deux liens de navigation adaptés au Module 06 ; texte du guide conservé."
+    }
+  ],
+  "tests": {
+    "liens_des_ajouts": "RÉUSSI",
+    "identifiants_html": "RÉUSSI",
+    "syntaxe_js": "RÉUSSI",
+    "kit_zip_9_fichiers": "RÉUSSI",
+    "simulation_suivi_et_studio_5_tests": "RÉUSSI",
+    "rendu_visuel": "NON TESTÉ",
+    "travaux_candidats": "NON EXÉCUTÉS"
+  }
+}

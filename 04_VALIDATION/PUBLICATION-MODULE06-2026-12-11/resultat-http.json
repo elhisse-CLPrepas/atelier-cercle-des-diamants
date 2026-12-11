@@ -1,0 +1,150 @@
+{
+  "date_reference": "2026-12-11",
+  "verification_utc": "2026-12-11T22:10:24.198857+00:00",
+  "site": "https://elhisse-clprepas.github.io/module06-Challenge-automne/",
+  "commit": "237b91fb0e03bffcd62e74600fc5af3ed26fbfa8",
+  "resultat": "RÉUSSI",
+  "ressources": [
+    {
+      "ressource": "index.html",
+      "http": 200,
+      "octets": 27671,
+      "sha256": "2b205fb1284e78bdd82c931577376a6c1773175b51b7bd73f480ed2554fc2ad9",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "parcours-module06.html",
+      "http": 200,
+      "octets": 7130,
+      "sha256": "986aa32b04b828f9d002acb77d30b1ea70b8d27f71e06b3c2d09b1b2bbe15eb3",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "seance-22.html",
+      "http": 200,
+      "octets": 20718,
+      "sha256": "125ad16ac9099495578f5024898c6c3947310e4b6d6d1a902a2fd1ca6ddcf182",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "seance-23.html",
+      "http": 200,
+      "octets": 18024,
+      "sha256": "9720cf205f7a8d6508a213710a84d846b76e07a1d51b88fdc957bd12b5043a59",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "seance-24.html",
+      "http": 200,
+      "octets": 14679,
+      "sha256": "e48d682d0cbf8aee1d8e5479dd7f496b2978dd2e99ea730c89eb52da67863750",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "reste-a-faire-s22-s23.html",
+      "http": 200,
+      "octets": 11965,
+      "sha256": "d1f3dee46f6a9bab316a8fe52f9b965ed210921cd84b36b81c93644becb6bec3",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "assets/data/module06-sessions.json",
+      "http": 200,
+      "octets": 4010,
+      "sha256": "33efac45e8435d487834182c354cd1c3b5a4033072387f1919c87492223c2c77",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "assets/js/reste-a-faire-s22-s23.js",
+      "http": 200,
+      "octets": 5262,
+      "sha256": "b097d374454cd95f508fd1ccd5a600eda5b141b1d4af53e819f7464753f289ed",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "assets/css/reste-a-faire-s22-s23.css",
+      "http": 200,
+      "octets": 4030,
+      "sha256": "53b326672c96c376e28409e47b3432de55674dbb38a7b55a527a4c7a632fe4cd",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "03-MESSAGES-WhatsApp/index.html",
+      "http": 200,
+      "octets": 12738,
+      "sha256": "165444aebd72ab1e99ff3b8b27bd8b872ba62b47bec4f82232a9e0a14ca07463",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "03-MESSAGES-WhatsApp/replay-s21.js",
+      "http": 200,
+      "octets": 5378,
+      "sha256": "a0b9aad1ea1f7618c2b88ef866055446c14329f10baf3e4f77c54067ae44ca6a",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "03-MESSAGES-WhatsApp/annonce-s23.js",
+      "http": 200,
+      "octets": 2333,
+      "sha256": "d23cccde68952c283666cffe5e1d780a794ffb71a349edc5e2745b4ceb4f4107",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "03-MESSAGES-WhatsApp/complements-s22-s23.js",
+      "http": 200,
+      "octets": 4041,
+      "sha256": "c767412ed7786819d11a0dd7dae93f6df6f6563d85651622d9b1bd1029c7d2af",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "02-GUIDES/lecture-workflows-s23/lecture-numerique.html",
+      "http": 200,
+      "octets": 87432,
+      "sha256": "1b94c64b5a39e0333a2c33241150a51c1bc7706340c9e85657708fbd2a043538",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "02-GUIDES/lecture-workflows-s23/lecture.js",
+      "http": 200,
+      "octets": 2526,
+      "sha256": "c307fb5ce283b93d64df5d3774e29bf64ee2666327153672513cf49145099c03",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "02-GUIDES/lecture-workflows-s23/lecture.css",
+      "http": 200,
+      "octets": 5705,
+      "sha256": "43d6274b561a58bac0cb7f343e41a9b346fc722c00c3d2da887a42c6871c9b95",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "03-MESSAGES-WhatsApp/lecteur-cercle-des-diamants/index.html",
+      "http": 200,
+      "octets": 566,
+      "sha256": "a861446d945d2091f01c36e43eb49d23bc7fc500f64c6d605dd7c544dac73c89",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "01-SEANCES/complements-s22-s23-2026-12-11/kit-reprise-s22-s23.zip",
+      "http": 200,
+      "octets": 5591,
+      "sha256": "f945c46c1fe59694971875dd1702398a29860d02dced9652db6fea43e4a81a17",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "03-MESSAGES-WhatsApp/lecteur-cercle-des-diamants/assets/index-Bg6Ztc8E.js",
+      "http": 200,
+      "octets": 26001,
+      "sha256": "b070c67d5c8e551b6ad16310917d05724f9d0e2967e0ad7912073c76ff357c79",
+      "identique_au_commit": true
+    },
+    {
+      "ressource": "03-MESSAGES-WhatsApp/lecteur-cercle-des-diamants/assets/index-DYyeoN8U.css",
+      "http": 200,
+      "octets": 9050,
+      "sha256": "b7be3767917eb052407c1b5285929aae3cd449fddc4f034db553d297cd70603f",
+      "identique_au_commit": true
+    }
+  ],
+  "limite": "Contrôle HTTP et concordance octet par octet ; rendu visuel et gestes utilisateur non vérifiés."
+}

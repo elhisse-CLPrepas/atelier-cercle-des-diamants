@@ -1,0 +1,23 @@
+{
+  "originals": {
+    "index.html": "fc331d8c40f1a986e459eb88bcdb3f5aab8c493455f7bd2e2e66888d7598400f",
+    "README.md": "a3bcf3478db1f96dd41fc792019e8ed7cb1c9ae40b9c4b2daecec30de82b367b"
+  },
+  "newFiles": [
+    "message-annonce-S23-organisation-git-2026-12-11.md",
+    "annonce-s23.js",
+    "annonce-s23-ui.js",
+    "lecteur-cercle-des-diamants"
+  ],
+  "outputs": {
+    "annonce-s23-ui.js": "d0e723dc1afb08c9c3a9413a69a985d323ba6824de6157af8e12d64624537b7f",
+    "annonce-s23.js": "d23cccde68952c283666cffe5e1d780a794ffb71a349edc5e2745b4ceb4f4107",
+    "index.html": "4614ca2c00f4487b0a215709c7fc189bf2fa4967530ab5cc35ec3dd8e047cd25",
+    "lecteur-cercle-des-diamants\\assets\\Couverture-Cercle-Des-Diamants-LN-IA-DizC0Frl.png": "282479a4ecde1c1cf9f63f7df7e07cd6fc11056ad7a693dd177d3257bf92d018",
+    "lecteur-cercle-des-diamants\\assets\\index-Bg6Ztc8E.js": "b070c67d5c8e551b6ad16310917d05724f9d0e2967e0ad7912073c76ff357c79",
+    "lecteur-cercle-des-diamants\\assets\\index-DYyeoN8U.css": "b7be3767917eb052407c1b5285929aae3cd449fddc4f034db553d297cd70603f",
+    "lecteur-cercle-des-diamants\\index.html": "9da568d04d7bf916e87b2acff85b9f253d1be6386a1f70d5e004b180605c6922",
+    "message-annonce-S23-organisation-git-2026-12-11.md": "8ca1beb8c66ecba4d4613995fddf78ef71c530af6907aab5a7ca7bd3608bb88e",
+    "README.md": "0ce1f59a5081ea9b5cd427a3c06cf95f7573e3f0547e16e30cb02ce8bb832594"
+  }
+}

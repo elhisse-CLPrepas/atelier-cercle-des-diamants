@@ -91,3 +91,81 @@ Prochaine action utile : relecture de la présentation par l'auteur puis prépar
 Instruction explicite de l'auteur : configurer le dépôt distant et pousser le projet vers https://github.com/elhisse-CLPrepas/atelier-cercle-des-diamants.git. Dépôt cible consulté avec git ls-remote : vide avant le premier envoi. Commit du README et de son suivi créé ; remote origin configuré en HTTPS. Préparation du push de main avec suivi origin/main. Sources originales et dossier privé absents des fichiers suivis. Aucun push forcé prévu.
 
 Fichiers modifiés : guide de versionnement, journal et suivi. Sources consultées : état Git local, règles d'exclusion et références distantes GitHub. Statut : DOCUMENTE pour les contrôles et la configuration réalisés. Aucune validation éditoriale nouvelle. Prochaine action : vérifier le résultat du push et la concordance de main avec origin/main.
+
+## 10 décembre 2026 — Lecteur numérique Vite et enrichissement du README
+
+Demande : enrichir la présentation et produire un mini-site de lecture avec balayage souple, retour et avance calibrés. Livrables : application Vite/TypeScript dans mini-site/, README enrichi, guide technique, tests de conservation du manuscrit et verrou de dépendances. Présentation bleu profond, or et papier clair en continuité avec la couverture existante. Navigation page à page, sommaire, clavier, gestes tactiles, curseur entier, réglage du texte, reprise locale et historique. Préférence de réduction des animations respectée.
+
+Sources consultées : README, introduction, chapitre pilote, cadrage et suivi du projet, fiche de couverture. Références techniques : documentation officielle Vite, Building for Production et Deploying a Static Site, consultée le 10 décembre 2026, liens dans mini-site/README.md. Source de couverture : 05_EDITION/Couverture-Cercle-Des-Diamants-LN-IA.png, création originale assistée par IA selon CHOIX-COUVERTURE.md. Aucun fait historique nouveau ni témoignage créé. Les textes du manuscrit sont importés sans réécriture et leurs références conservées.
+
+Statut : PROPOSITION pour le lecteur, son ouverture, sa clôture et la présentation enrichie ; DOCUMENTE pour les opérations techniques contrôlées. Validation d'auteur NON_RECUE. Fichiers modifiés : README.md, .gitignore, journal et suivi ; ajout de mini-site/. Sources originales et dossier privé non embarqués. Aucun déploiement ni envoi externe.
+
+Contrôles : compilation TypeScript/Vite et cinq tests automatisés réussis. Accès au navigateur de prévisualisation indisponible ; rendu visuel et gestes sur appareil réel restent à contrôler. Prochaine action utile : lancer la prévisualisation locale, relire le parcours sur ordinateur et téléphone puis recueillir les choix de l'auteur.
+
+## 10 décembre 2026 — Lanceur Windows du lecteur
+
+Demande : générer un lanceur Windows pour visualiser le site. Livrable : VISUALISER-LE-LIVRE.cmd à la racine. Le lanceur rejoint mini-site depuis son propre emplacement, contrôle Node.js et npm, installe les dépendances si nécessaire avec le verrou npm, puis lance Vite avec ouverture automatique du navigateur. Serveur limité à 127.0.0.1 ; fenêtre conservée pendant la lecture et arrêt par Ctrl+C. Aucune modification de la politique PowerShell.
+
+Fichiers modifiés : README.md, mini-site/README.md, ce journal et SUIVI-CHAPITRES.csv ; ajout du lanceur. Sources consultées : package.json, verrou de dépendances et structure locale du site. Statut : DOCUMENTE pour le fonctionnement codé et le contrôle des prérequis. Test réalisé : cmd.exe /d /c VISUALISER-LE-LIVRE.cmd --check, réussi. Ouverture du navigateur et contrôle visuel non exécutés ; ils restent à effectuer sur le poste de lecture. Aucune modification du manuscrit ni validation éditoriale nouvelle.
+
+Prochaine action utile : double-cliquer sur le lanceur et vérifier la lecture dans le navigateur.
+
+## 11 décembre 2026 — Intégration du lecteur et de l’annonce dans le Studio Messages S23
+
+Instruction explicite : intégrer le lecteur numérique et le message S23 fourni dans le Studio Module 06 situé dans D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-06/MODULE06-Challenge-Automne/03-MESSAGES-WhatsApp. Les instructions AGENTS.md du Module 06 ont été consultées. Installation hors de l'espace de travail autorisée par le mécanisme système.
+
+Livraison : annonce distincte adaptée au gras WhatsApp, extensions de données et d'interface, section de chargement S23, lecteur compilé ouvrable depuis le disque et dans un cadre du Studio. Les 17 messages de référence restent conservés. Le message généré S23 d'origine et les brouillons ne sont pas écrasés. Le chargement explicite utilise la confirmation déjà présente dans le Studio. Aucun envoi, push ni déploiement. Le journal d'envois n'a pas été modifié.
+
+Sauvegarde : Module06-Challenge-Automne/07-RAPPORTS/sauvegarde-studio-s23-2026-12-11T14-06-53-587Z. Rapport externe : 07-RAPPORTS/rapport-integration-studio-s23-2026-12-11.md. Outil local ajouté : 10_OUTILS/integrer-studio-s23.mjs. Préparation et manifeste : 04_VALIDATION/INTEGRATION-STUDIO-S23-2026-12-11/.
+
+Contrôles : compilation Vite portable sans import ESM, syntaxe des scripts, préservation du catalogue, contrôle des neuf empreintes après installation et présence des ressources liées. Contrôle visuel et interactions réelles NON TESTÉS. Sources : message fourni par l'auteur, Studio existant, manuscrit et couverture déjà présents. Statut : DOCUMENTE pour l'installation et les contrôles ; PROPOSITION pour l'intégration éditoriale, validation d'auteur NON_RECUE.
+
+Prochaine action : ouvrir l'index du Studio, choisir Charger l'annonce S23 dans l'éditeur, relire l'aperçu et ouvrir le lecteur. Aucun lien public du lecteur n'est supposé ni inclus dans l'annonce.
+
+## 11 décembre 2026 — Compléments pédagogiques S22–S23 du Module 06
+
+Demande de l'auteur : avancer dans MODULE06-Challenge-Automne et produire le reste à faire S22/S23 à la date du vendredi 11 décembre, en s'appuyant sur les ateliers S21, S22 et S23 fournis. Instructions AGENTS et sources des quatre dossiers consultées. Périmètre : compléments pédagogiques et suivi vierge ; aucune manipulation ni validation candidat simulée comme réalisée.
+
+Production externe : reste-a-faire-s22-s23.html, six documents de synthèse en Markdown/HTML, 23 copies documentaires tracées, huit modèles et un README en ZIP, guide numérique des workflows S23, deux nouveaux messages de reprise dans le Studio, mise en cohérence des contenus actifs, calendrier et points d'entrée. S23 reprend 19 h, heure de Marrakech, d'après son README, sa fiche et son conducteur. Pratique locale et lecture du scénario distant séparées. S24 reste au 14 décembre. Les ateliers frères et les exports originaux ne sont pas modifiés.
+
+Outils locaux : 10_OUTILS/preparer-module06-s22-s23.py, 10_OUTILS/complements-module06/, 10_OUTILS/verifier-complements-module06.cjs et 10_OUTILS/verifier-http-module06.py. Préparation et preuves techniques : 04_VALIDATION/COMPLEMENTS-MODULE06-2026-12-11/. Installation hors espace courant autorisée par le mécanisme système ; 73 fichiers installés et contrôlés par empreintes, dont 12 existants sauvegardés dans Module06-Challenge-Automne/07-RAPPORTS/sauvegarde-complements-s22-s23-20261211T215235497143Z.
+
+Sources : contenus communs et fichiers sélectionnés des trois ateliers ; registre et manifeste dans 01-SEANCES/complements-s22-s23-2026-12-11/ du Module 06. Contrôles : liens des ajouts, identifiants HTML, syntaxe JS, intégrité du ZIP ; cinq tests du suivi et du Studio réussis ; onze réponses HTTP 200 sur serveur temporaire ensuite arrêté. Rendu visuel et interactions réelles NON TESTÉS. Aucun envoi, commit, push ni publication.
+
+Statut : DOCUMENTE pour la livraison et les contrôles ; PROPOSITION À RELIRE pour les nouveaux compléments. Validation d'auteur NON_RECUE. Le suivi du livre est conservé sans changement de statut des chapitres. Prochaine action : ouvrir le parcours Module 06, vérifier le rendu et relire les nouvelles consignes avant usage pédagogique.
+
+## 11 décembre 2026 — Versionnement du Module 06 et préparation de publication
+
+Demande : versionner les changements du Module 06 puis préparer push et déploiement sur les pistes GitHub existantes. Dépôt conservé : https://github.com/elhisse-CLPrepas/module06-Challenge-automne.git, main. Consultation distante autorisée : référence f836244242281471c5fbe5344942f259aecd35de, Pages legacy sur main, racine /, état built. Un push effectif déclencherait la publication existante ; aucun changement de configuration distante.
+
+Commit local créé : 237b91f, « Enrichir le Module 06 pour les reprises S22 et S23 », 93 fichiers modifiés. Ajouts : contrôle de prépublication portable et fiche de préparation push/déploiement. Exclusions : sauvegardes, ZIP auteur en double et journaux locaux d'installation conservés sur disque. Sauvegarde du .gitignore : Module06-Challenge-Automne/07-RAPPORTS/sauvegarde-preparation-git-20261211T220401629219Z.
+
+Contrôles : instantané Git indexé puis HEAD, 42 HTML, 27 JSON et 4 ZIP ; cibles versionnées présentes, archives intègres, cinq tests de suivi/Studio et onze lectures HTTP locales réussis. Espaces Markdown de saut de ligne conservés ; contrôle Git d'espacement exécuté avec blank-at-eol désactivé. Recherche ciblée de clés et jetons sans correspondance nouvelle. Rendu visuel NON TESTÉ.
+
+Tentative de git push --dry-run origin main non exécutée : demande système refusée par l'utilisateur, sans raison supplémentaire fournie. Aucun nouvel essai distant après ce refus. Aucun push effectif, déploiement ou envoi. État final du Module 06 : propre, un commit local en avance sur la référence origin/main connue.
+
+Statut : DOCUMENTE pour le commit et les contrôles ; supports nouveaux toujours PROPOSITION, validation d'auteur NON_RECUE. Fiche de préparation versionnée : 07-RAPPORTS/PREPARATION-PUSH-DEPLOIEMENT-2026-12-11.md dans le Module 06. Prochaine action : autoriser la vérification distante puis décider du push déclenchant Pages.
+
+## 11 décembre 2026 — Push et publication effective du Module 06
+
+Instruction explicite : « ok lancer le push ». État initial : main propre, un commit en avance. git push origin main exécuté avec succès vers https://github.com/elhisse-CLPrepas/module06-Challenge-automne.git : f836244 vers 237b91fb0e03bffcd62e74600fc5af3ed26fbfa8.
+
+Vérifications distantes : git ls-remote confirme le commit 237b91f sur main ; run GitHub Actions 48895448427 terminé avec conclusion success pour ce même commit ; API Pages indique built sans erreur. Site : https://elhisse-clprepas.github.io/module06-Challenge-automne/. Configuration existante main/racine conservée.
+
+Contrôle public : 20 ressources HTTP 200, comparées octet par octet aux blobs du commit publié, toutes identiques. Parcours de reprise, pages S22/S23/S24, Studio, extensions, guide des workflows, lecteur du Cercle, JS/CSS et kit ZIP inclus. Rapport : 04_VALIDATION/PUBLICATION-MODULE06-2026-12-11/resultat-http.json. Outil ajouté dans l'atelier de production : 10_OUTILS/verifier-publication-module06.py.
+
+État final du Module 06 : main synchronisée avec origin/main, arbre propre. Aucun commit supplémentaire créé pour consigner le contrôle dans le site. Statut : DOCUMENTE pour le push et la publication technique ; aucun nouveau statut de validation pédagogique ou éditoriale. Rendu visuel et gestes utilisateur NON TESTÉS. Aucun envoi WhatsApp.
+
+Prochaine action utile : ouvrir le parcours publié et effectuer la relecture visuelle avec le pilote.
+
+## 11 décembre 2026 — Poursuite du versionnement local du dossier du livre
+
+Demande : continuer le versionnement du dossier de travail en local. Périmètre retenu : dépôt courant Atelier-Livre-Cercle-Des-Diamants-LN-IA-v0.1 ; aucun changement du dépôt externe Module 06. État initial : main synchronisée avec la référence origin/main connue, commit 3968f29, fichiers du lecteur et travaux d'atelier non committés.
+
+Premier commit local créé : e01d904, « Ajouter le lecteur numérique Vite et son lanceur Windows », 13 fichiers. Second ensemble préparé : outils d'intégration et de contrôle, contenus de production, manifestes et rapports Module 06, documentation de versionnement, journal et suivi. Les copies générées 04_VALIDATION/**/livraison/ restent sur disque et sont exclues de Git. Les cinq fichiers de preuve et de manifeste voisins restent suivis ; les sources originales, le dossier privé, node_modules et la compilation dist restent exclus.
+
+Contrôles de cette session : compilation TypeScript/Vite réussie, cinq tests du lecteur réussis, lanceur en mode --check réussi ; JSON des nouveaux fichiers lisibles, syntaxe Python analysée sans exécution des scripts d'installation, colonnes du CSV de suivi cohérentes, recherche ciblée de signatures de clés ou jetons sans correspondance. Contrôle de l'index avant chaque commit. Aucun nouveau contrôle visuel ni réseau ; les tests et publications antérieurs restent datés dans leurs rapports.
+
+Sources consultées : instructions AGENTS, état et diff Git, README et guides locaux, sources/tests/configuration du lecteur, manifestes et rapports des interventions précédentes. Statut : DOCUMENTE pour le versionnement et les contrôles ; aucun nouveau fait historique ni validation éditoriale. Le manuscrit reste inchangé ; les nouveaux supports gardent leur statut PROPOSITION, validation d'auteur NON_RECUE.
+
+Aucun push, déploiement ou message envoyé. Prochaine action utile : poursuivre la relecture du chapitre 1 ou examiner les deux commits locaux avant un éventuel envoi distant explicitement demandé.

@@ -1,0 +1,13 @@
+✔ suivi initial vierge : aucun état terminé et aucune validation attribuée (3.6062ms)
+✔ export et reprise conservent les observations réelles (7.894ms)
+✔ un import invalide ou une annulation préserve le brouillon (1.8933ms)
+✔ le suivi reste exportable lorsque le navigateur refuse le stockage (1.3048ms)
+✔ extension Studio : messages et S21 conservés, S22 et S23 enrichis sans accès aux brouillons (8.8421ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 186.135
