@@ -1,0 +1,41 @@
+{
+  "site": "https://elhisse-clprepas.github.io/atelier-cercle-des-diamants/",
+  "commit": "c2ca1c1f2fcb5e287f77d3047ff31cd2bfba8600",
+  "run_id": "48899051262",
+  "resultat": "RÉUSSI",
+  "ressources": [
+    {
+      "ressource": "index.html",
+      "http": 200,
+      "octets": 598,
+      "sha256": "205929c48b88b19c622951fb1885e7edf836dca90afc91174a11602fc68f13fc",
+      "comparaison": "fins_de_ligne_normalisees",
+      "identique_a_la_compilation": true
+    },
+    {
+      "ressource": "assets/index-BfMmoIPG.js",
+      "http": 200,
+      "octets": 26663,
+      "sha256": "6ef8d67d64b256dbc92a04448fe62592450d387986e19f79bfb3319f123d3d9a",
+      "comparaison": "fins_de_ligne_normalisees",
+      "identique_a_la_compilation": true
+    },
+    {
+      "ressource": "assets/index-DYyeoN8U.css",
+      "http": 200,
+      "octets": 9050,
+      "sha256": "b7be3767917eb052407c1b5285929aae3cd449fddc4f034db553d297cd70603f",
+      "comparaison": "fins_de_ligne_normalisees",
+      "identique_a_la_compilation": true
+    },
+    {
+      "ressource": "assets/Couverture-Cercle-Des-Diamants-LN-IA-DizC0Frl.png",
+      "http": 200,
+      "octets": 2707900,
+      "sha256": "282479a4ecde1c1cf9f63f7df7e07cd6fc11056ad7a693dd177d3257bf92d018",
+      "comparaison": "octets",
+      "identique_a_la_compilation": true
+    }
+  ],
+  "limite": "Contrôle HTTP, marqueur et ressources ; rendu visuel et gestes utilisateur non vérifiés."
+}

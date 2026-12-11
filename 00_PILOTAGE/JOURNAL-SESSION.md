@@ -181,3 +181,11 @@ Fichiers modifiés : README, guide du mini-site, guide de versionnement, journal
 Contrôles avant push : cinq tests du lecteur réussis, compilation TypeScript/Vite réussie, génération du marqueur local réussie, imports des manuscrits et couverture présents dans Git, diff relu. Statut : DOCUMENTE pour la configuration ; textes du lecteur toujours PROPOSITION, validation d'auteur NON_RECUE. La publication technique ne vaut pas validation éditoriale.
 
 Suite de cette mission autorisée : commit de configuration, push main, suivi du run de déploiement, contrôle du marqueur correspondant au commit et des ressources publiques. Le workflow et le marqueur conservent l'identité du déploiement. Le compte rendu final rapporte le résultat réel ; le reçu HTTP est conservé localement dans mini-site/dist/verification-publication.json, hors Git, pour éviter un second déploiement documentaire. Aucun envoi WhatsApp.
+
+## 11 décembre 2026 — Publication initiale du lecteur et vérification publique
+
+Push réussi de 3968f29 à c2ca1c1f2fcb5e287f77d3047ff31cd2bfba8600. Le workflow GitHub Actions 48899051262 est terminé avec conclusion success pour ce commit. Site public : https://elhisse-clprepas.github.io/atelier-cercle-des-diamants/. Le fichier deploiement.json confirme le commit, le dépôt et le run attendus.
+
+Contrôle HTTP : accueil, JavaScript, CSS, couverture et marqueur accessibles. Les ressources correspondent à la compilation locale ; pour les textes, les fins de ligne Windows CRLF et Linux LF sont normalisées avant comparaison. La première comparaison stricte avait signalé uniquement cette différence de format dans index.html ; le vérificateur est corrigé et le contrôle complet est réussi. La couverture est comparée octet par octet. Reçu du déploiement initial : 04_VALIDATION/DEPLOIEMENT-LIVRE-2026-12-11/RESULTAT-INITIAL.json.
+
+Le correctif du vérificateur et cette trace sont enregistrés dans un commit complémentaire, à pousser dans le mandat de publication en cours. Ce push relance le même workflow ; son marqueur sera contrôlé avant la livraison finale. Aucun texte du manuscrit ni statut éditorial modifié. Rendu visuel et interactions réelles NON TESTÉS ; décision de validation d'auteur NON_RECUE. Prochaine action utile : relire le lecteur public sur ordinateur et téléphone.

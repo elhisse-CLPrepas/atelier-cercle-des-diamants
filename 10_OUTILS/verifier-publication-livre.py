@@ -44,9 +44,14 @@ paths.extend(path.relative_to(DIST).as_posix() for path in (DIST / 'assets').glo
 
 def check(path):
     received = get(path)
-    if received != (DIST / path).read_bytes():
+    expected = (DIST / path).read_bytes()
+    # Git checkout and HTML generation can use CRLF on Windows and LF on Linux.
+    text = Path(path).suffix in ('.html', '.css', '.js')
+    comparable_received = received.replace(b'\r\n', b'\n') if text else received
+    comparable_expected = expected.replace(b'\r\n', b'\n') if text else expected
+    if comparable_received != comparable_expected:
         raise RuntimeError('La ressource ne correspond pas à la compilation locale : ' + path)
-    return {'ressource': path, 'http': 200, 'octets': len(received), 'sha256': hashlib.sha256(received).hexdigest(), 'identique_a_la_compilation': True}
+    return {'ressource': path, 'http': 200, 'octets': len(received), 'sha256': hashlib.sha256(received).hexdigest(), 'comparaison': 'fins_de_ligne_normalisees' if text else 'octets', 'identique_a_la_compilation': True}
 
 with ThreadPoolExecutor(max_workers=4) as pool:
     resources = list(pool.map(check, paths))
